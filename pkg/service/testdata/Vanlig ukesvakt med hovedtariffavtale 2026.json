@@ -1,0 +1,307 @@
+{
+  "nav_id": "123456",
+  "resource_id": "E123456",
+  "leder_resource_id": "654321",
+  "leder_nav_id": "M654321",
+  "leder_navn": "Kalpana, Bran",
+  "leder_epost": "Bran.Kalpana@nav.no",
+  "dager": [
+    {
+      "dato": "2026-10-14T00:00:00",
+      "skjema_tid": 7.75,
+      "skjema_navn": "BV 0800-1545 m/Beredskapsvakt, start vakt kl 1600 (2018)",
+      "godkjent": 4,
+      "virkedag": "Virkedag",
+      "stemplinger": [
+        {
+          "stempling_tid": "2026-10-14T08:00:00",
+          "navn": "Inn",
+          "type": "B1",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": null
+        },
+        {
+          "stempling_tid": "2026-10-14T16:00:00",
+          "navn": "Ut",
+          "type": "B2",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": null
+        }
+      ],
+      "stillinger": [
+        {
+          "post_id": "258",
+          "parttime_pct": 100,
+          "koststed": "000000",
+          "produkt": "000000",
+          "oppgave": "000000",
+          "rate_k001": 964000
+        }
+      ]
+    },
+    {
+      "dato": "2026-10-21T00:00:00",
+      "skjema_tid": 7.75,
+      "skjema_navn": "BV 0800-1545 m/Beredskapsvakt, start vakt kl 1600 (2018)",
+      "godkjent": 4,
+      "virkedag": "Virkedag",
+      "stemplinger": [
+        {
+          "stempling_tid": "2026-10-21T08:00:00",
+          "navn": "Inn",
+          "type": "B1",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": null
+        },
+        {
+          "stempling_tid": "2026-10-21T17:00:00",
+          "navn": "Ut",
+          "type": "B2",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": null
+        }
+      ],
+      "stillinger": [
+        {
+          "post_id": "258",
+          "parttime_pct": 100,
+          "koststed": "000000",
+          "produkt": "000000",
+          "oppgave": "000000",
+          "rate_k001": 964000
+        }
+      ]
+    },
+    {
+      "dato": "2026-10-20T00:00:00",
+      "skjema_tid": 7.75,
+      "skjema_navn": "BV 0800-1545 m/Beredskapsvakt, start vakt kl 1600 (2018)",
+      "godkjent": 4,
+      "virkedag": "Virkedag",
+      "stemplinger": [
+        {
+          "stempling_tid": "2026-10-20T08:30:00",
+          "navn": "Inn",
+          "type": "B1",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": null
+        },
+        {
+          "stempling_tid": "2026-10-20T17:00:00",
+          "navn": "Ut",
+          "type": "B2",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": null
+        },
+        {
+          "stempling_tid": "2026-10-20T20:00:00",
+          "navn": "Inn",
+          "type": "B1",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": null
+        },
+        {
+          "stempling_tid": "2026-10-20T20:59:59",
+          "navn": "Overtid",
+          "type": "B6",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": "Endring i prod, BV"
+        },
+        {
+          "stempling_tid": "2026-10-20T21:00:00",
+          "navn": "Ut",
+          "type": "B2",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": null
+        },
+        {
+          "stempling_tid": "2026-10-20T23:30:00",
+          "navn": "Inn",
+          "type": "B1",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": null
+        },
+        {
+          "stempling_tid": "2026-10-21T00:29:59",
+          "navn": "Overtid",
+          "type": "B6",
+          "fravar_kode": 1,
+          "fravar_kode_navn": "Inne",
+          "overtid_begrunnelse": "Oppringt vakt, feilsøk, BV"
+        },
+        {
+          "stempling_tid": "2026-10-21T00:30:00",
+          "navn": "Ut",
+          "type": "B2",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": null
+        }
+      ],
+      "stillinger": [
+        {
+          "post_id": "258",
+          "parttime_pct": 100,
+          "koststed": "000000",
+          "produkt": "000000",
+          "oppgave": "000000",
+          "rate_k001": 964000
+        }
+      ]
+    },
+    {
+      "dato": "2026-10-19T00:00:00",
+      "skjema_tid": 7.75,
+      "skjema_navn": "BV 0800-1545 m/Beredskapsvakt, start vakt kl 1600 (2018)",
+      "godkjent": 4,
+      "virkedag": "Virkedag",
+      "stemplinger": [
+        {
+          "stempling_tid": "2026-10-19T08:45:00",
+          "navn": "Inn",
+          "type": "B1",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": null
+        },
+        {
+          "stempling_tid": "2026-10-19T16:30:00",
+          "navn": "Ut",
+          "type": "B2",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": null
+        }
+      ],
+      "stillinger": [
+        {
+          "post_id": "258",
+          "parttime_pct": 100,
+          "koststed": "000000",
+          "produkt": "000000",
+          "oppgave": "000000",
+          "rate_k001": 964000
+        }
+      ]
+    },
+    {
+      "dato": "2026-10-18T00:00:00",
+      "skjema_tid": 0,
+      "skjema_navn": "BV Søndag IKT",
+      "godkjent": 4,
+      "virkedag": "Søndag",
+      "stemplinger": null,
+      "stillinger": [
+        {
+          "post_id": "258",
+          "parttime_pct": 100,
+          "koststed": "000000",
+          "produkt": "000000",
+          "oppgave": "000000",
+          "rate_k001": 964000
+        }
+      ]
+    },
+    {
+      "dato": "2026-10-17T00:00:00",
+      "skjema_tid": 0,
+      "skjema_navn": "BV Lørdag IKT",
+      "godkjent": 4,
+      "virkedag": "Lørdag",
+      "stemplinger": null,
+      "stillinger": [
+        {
+          "post_id": "258",
+          "parttime_pct": 100,
+          "koststed": "000000",
+          "produkt": "000000",
+          "oppgave": "000000",
+          "rate_k001": 964000
+        }
+      ]
+    },
+    {
+      "dato": "2026-10-16T00:00:00",
+      "skjema_tid": 7.75,
+      "skjema_navn": "BV 0800-1545 m/Beredskapsvakt, start vakt kl 1600 (2018)",
+      "godkjent": 4,
+      "virkedag": "Virkedag",
+      "stemplinger": [
+        {
+          "stempling_tid": "2026-10-16T08:00:00",
+          "navn": "Inn",
+          "type": "B1",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": null
+        },
+        {
+          "stempling_tid": "2026-10-16T14:00:00",
+          "navn": "Ut",
+          "type": "B2",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": null
+        }
+      ],
+      "stillinger": [
+        {
+          "post_id": "258",
+          "parttime_pct": 100,
+          "koststed": "000000",
+          "produkt": "000000",
+          "oppgave": "000000",
+          "rate_k001": 964000
+        }
+      ]
+    },
+    {
+      "dato": "2026-10-15T00:00:00",
+      "skjema_tid": 7.75,
+      "skjema_navn": "BV 0800-1545 m/Beredskapsvakt, start vakt kl 1600 (2018)",
+      "godkjent": 4,
+      "virkedag": "Virkedag",
+      "stemplinger": [
+        {
+          "stempling_tid": "2026-10-15T07:45:00",
+          "navn": "Inn",
+          "type": "B1",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": null
+        },
+        {
+          "stempling_tid": "2026-10-15T18:00:00",
+          "navn": "Ut",
+          "type": "B2",
+          "fravar_kode": 0,
+          "fravar_kode_navn": "Ute",
+          "overtid_begrunnelse": null
+        }
+      ],
+      "stillinger": [
+        {
+          "post_id": "258",
+          "parttime_pct": 100,
+          "koststed": "000000",
+          "produkt": "000000",
+          "oppgave": "000000",
+          "rate_k001": 964000
+        }
+      ]
+    }
+  ],
+  " leder_navn": "Kalpana, Bran",
+  " leder_epost": "Bran.Kalpana@nav.no",
+  " leder_nav_id": "M654321"
+}

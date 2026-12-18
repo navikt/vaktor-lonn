@@ -418,17 +418,28 @@ func calculateSalary(beredskapsvakt gensql.Beredskapsvakt, tiddataResult models.
 		return nil, "Data fra MinWinTid er ikke gyldig", fmt.Errorf("tried to create timesheet: %v", errFields)
 	}
 
+	satser := models.Satser{
+		Helg:    decimal.NewFromInt(84),
+		Dag:     decimal.NewFromInt(19),
+		Natt:    decimal.NewFromInt(32),
+		Utvidet: decimal.NewFromInt(40),
+	}
+
+	if beredskapsvakt.PeriodBegin.Before(time.Date(2026, 5, 1, 0, 0, 0, 0, time.UTC)) {
+		satser = models.Satser{
+			Helg:    decimal.NewFromInt(65),
+			Dag:     decimal.NewFromInt(15),
+			Natt:    decimal.NewFromInt(25),
+			Utvidet: decimal.NewFromInt(25),
+		}
+	}
+
 	minWinTid := models.MinWinTid{
 		ResourceID:   tiddataResult.NavID,
 		ApproverID:   tiddataResult.LederNavID,
 		ApproverName: tiddataResult.LederNavn,
-		Satser: models.Satser{
-			Helg:    decimal.NewFromInt(84),
-			Dag:     decimal.NewFromInt(19),
-			Natt:    decimal.NewFromInt(32),
-			Utvidet: decimal.NewFromInt(40),
-		},
-		Timesheet: timesheet,
+		Satser:       satser,
+		Timesheet:    timesheet,
 	}
 
 	payroll, err := calculator.GuarddutySalary(vaktplan, minWinTid)
