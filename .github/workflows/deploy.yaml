@@ -30,7 +30,7 @@ jobs:
           files: .nais/prod.yaml,.nais/dev.yaml
       - name: Push docker image to GAR
         if: steps.changed-files.outputs.changed != 'only-inputs'
-        uses: nais/docker-build-push@dd7421d5068057a020ca46ead966c26190c516b1
+        uses: nais/docker-build-push@2cbd64fdee88210aa12d6e871b4672f036a55ee7
         id: docker-build-push
         with:
           team: vaktor
@@ -41,7 +41,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-      - uses: nais/deploy/actions/deploy@7b60caaded00332e9aa117a8342daa0876851dfe
+      - uses: nais/deploy/actions/deploy@c9daf8cb60fe658773964ad6d548d92d441705c7
         env:
           CLUSTER: dev-gcp
           RESOURCE: .nais/dev.yaml
@@ -55,7 +55,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-      - uses: nais/deploy/actions/deploy@7b60caaded00332e9aa117a8342daa0876851dfe
+      - uses: nais/deploy/actions/deploy@c9daf8cb60fe658773964ad6d548d92d441705c7
         env:
           CLUSTER: prod-gcp
           RESOURCE: .nais/prod.yaml
